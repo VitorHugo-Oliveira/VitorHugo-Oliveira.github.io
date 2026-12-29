@@ -1,0 +1,9 @@
+>home: introdução
+>sobre: sobre mim
+>projetos: portifólio
+>contato: email e telefone para contato (formulário)
+
+index.html
+sobre.html
+projetos.html
+contato.html
